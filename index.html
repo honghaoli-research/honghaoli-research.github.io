@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c1311">
+<title>Honghao Li</title>
+<meta name="description" content="Honghao Li is a PhD candidate in the Department of Sociology at the University of Warwick, working on social epistemology, algorithmic recommendation, generative AI and knowledge.">
+<meta name="author" content="Honghao Li">
+<link rel="canonical" href="https://honghaoli-research.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Honghao Li">
+<meta property="og:description" content="PhD candidate in the Department of Sociology at the University of Warwick, working on social epistemology, algorithmic recommendation, generative AI and knowledge.">
+<meta property="og:url" content="https://honghaoli-research.github.io/">
+<meta property="og:image" content="https://honghaoli-research.github.io/photo.jpg">
+<meta property="og:image:width" content="1237">
+<meta property="og:image:height" content="1650">
+<meta property="og:image:alt" content="Portrait of Honghao Li">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c1311'/%3E%3Crect x='7' y='11' width='18' height='4' fill='%23c8a96a'/%3E%3Crect x='7' y='18' width='18' height='2' fill='%23c8a96a'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: dark;
+    --paper: #0c1311;
+    --ink: #ece6d6;
+    --soft: #a7a593;
+    --gold: #c8a96a;
+    --green: #8fc4a3;
+    --green-light: #b4dcc3;
+    --hairline: #26302b;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--paper); }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+    font-size: 1.125rem;
+    line-height: 1.7;
+    font-variant-numeric: oldstyle-nums proportional-nums;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  ::selection { background: rgba(200, 169, 106, 0.32); color: #fff8e8; }
+  .page {
+    max-width: 54rem;
+    margin: 0 auto;
+    padding: clamp(3rem, 9vh, 6rem) 1.5rem 4rem;
+  }
+  h1 {
+    margin: 0;
+    font-size: clamp(2.5rem, 6.5vw, 3.75rem);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.015em;
+  }
+  .role {
+    margin: 0.75rem 0 0;
+    color: var(--soft);
+  }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 1.75rem;
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-variant-numeric: lining-nums;
+  }
+  .rule {
+    margin: 2rem 0 0;
+    border-top: 3px solid var(--gold);
+  }
+  .rule::after {
+    content: "";
+    display: block;
+    margin-top: 3px;
+    border-top: 1px solid var(--gold);
+  }
+  section {
+    display: grid;
+    grid-template-columns: 10rem minmax(0, 1fr);
+    column-gap: 2.5rem;
+    margin-top: 2.75rem;
+  }
+  section > h2 {
+    grid-column: 1;
+    margin: 0;
+    font-size: 1.125rem;
+    font-weight: 400;
+    line-height: 1.7;
+    color: var(--gold);
+  }
+  section > div { grid-column: 2; }
+  .portrait {
+    grid-column: 1;
+    align-self: start;
+    margin: 6px;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: #070707;
+    outline: 1px solid rgba(200, 169, 106, 0.6);
+    outline-offset: 5px;
+  }
+  .portrait img {
+    display: block;
+    width: 118.94%;
+    max-width: none;
+    height: auto;
+    margin: -1.92% 0 0 -10.58%;
+  }
+  p { margin: 0 0 1rem; text-wrap: pretty; }
+  section > div > :last-child { margin-bottom: 0; }
+  a {
+    color: var(--green);
+    text-decoration-line: underline;
+    text-decoration-thickness: 1px;
+    text-decoration-color: rgba(143, 196, 163, 0.45);
+    text-underline-offset: 0.2em;
+  }
+  a:hover { color: var(--green-light); text-decoration-color: currentColor; }
+  a:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  cite { font-style: italic; }
+  dl {
+    margin: 0;
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: 0.4rem 1.25rem;
+  }
+  dt {
+    color: var(--soft);
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+  dd { margin: 0; }
+  footer {
+    margin-top: 4rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--hairline);
+    color: var(--soft);
+    font-size: 0.95rem;
+  }
+  @media (max-width: 44rem) {
+    section { display: block; margin-top: 2.25rem; }
+    section > h2 { margin-bottom: 0.35rem; }
+    .portrait { width: 8rem; margin: 6px 0 1.75rem 6px; }
+  }
+  @media (max-width: 30rem) {
+    body { font-size: 1.0625rem; }
+    section > h2 { font-size: 1.0625rem; }
+    dl { grid-template-columns: 1fr; row-gap: 0; }
+    dd { margin-bottom: 0.6rem; }
+  }
+  @media print {
+    :root { color-scheme: light; --paper: #fff; --ink: #000; --soft: #333; --gold: #000; --green: #000; --hairline: #999; }
+    .page { max-width: none; padding: 0; }
+    a { text-decoration-color: currentColor; }
+    .portrait { outline: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <h1>Honghao Li</h1>
+  <p class="role">PhD candidate, <a href="https://warwick.ac.uk/fac/soc/sociology/">Department of Sociology</a>, University of Warwick</p>
+  <ul class="links">
+    <li><a href="mailto:Honghao.Li@warwick.ac.uk">Honghao.Li@warwick.ac.uk</a></li>
+    <li><a href="https://orcid.org/0009-0000-4262-7088">ORCID</a></li>
+  </ul>
+  <div class="rule" aria-hidden="true"></div>
+</header>
+
+<main>
+  <section>
+    <div class="portrait"><img src="photo.jpg" width="1237" height="1650" alt="Portrait of Honghao Li"></div>
+    <div>
+      <p>My thesis, <cite>Knowledge Governance in the Algorithmic Age</cite>, develops a dual-track instrument that codes a person’s epistemological stance and counts its changes between interviews. I use it to follow forty university students in China through four weeks of searching with an AI chat tool or a recommendation platform.</p>
+      <p>The thesis was submitted in October 2026. My supervisors are Steve Fuller and Ulf Liebe.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Interests</h2>
+    <div>
+      <p>Social epistemology; personal epistemology and epistemic cognition; algorithmic recommendation, filter bubbles and information cocoons; generative AI and knowledge; digital sociology; Chinese digital platforms. I&nbsp;work with qualitative interviews and mixed methods.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    <div>
+      <p>“<a href="https://social-epistemology.com/2026/12/11/can-you-take-the-question-back-ai-and-decaf-judgement-honghao-li/">Can You Take the Question Back? AI and Decaf Judgement</a>.” <cite>Social Epistemology Review and Reply Collective</cite> 15 (12): 30–34, December 2026.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div>
+      <dl>
+        <dt>2021–present</dt><dd>PhD in Sociology, University of Warwick</dd>
+        <dt>2019–2020</dt><dd>MA in Digital Media and Society, Loughborough University</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>Last updated December 2026</footer>
+
+</div>
+</body>
+</html>
